@@ -3,7 +3,7 @@
   "description": "SignalWire SWAIG SDK",
   "author": "SignalWire Team <open.source@signalwire.com>",
   "license": "MIT",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "dist/index.node.js",
   "exports": {
     "require": "./dist/index.node.js",
