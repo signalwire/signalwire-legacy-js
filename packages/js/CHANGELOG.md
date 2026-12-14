@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.30.1] - 2026-12-14
+
+### Changed
+
+- [#1349](https://github.com/signalwire/signalwire-legacy-js/pull/1349) [`dc8f9ccff6c2364e8043f93237088f4d74beb010`](https://github.com/signalwire/signalwire-legacy-js/commit/dc8f9ccff6c2364e8043f93237088f4d74beb010) Thanks [@jpsantosbh](https://github.com/jpsantosbh)! - Require Node.js 16 or newer. `@signalwire/core` now depends on `uuid@^11.1.1` to resolve GHSA-w5hq-g745-h8pq, and that version no longer runs on Node.js 14.
+
+### Dependencies
+
+- Updated dependencies [[`dc8f9ccff6c2364e8043f93237088f4d74beb010`](https://github.com/signalwire/signalwire-legacy-js/commit/dc8f9ccff6c2364e8043f93237088f4d74beb010), [`80f917d8925b95defc91abb962ea9b3fdd9cb02c`](https://github.com/signalwire/signalwire-legacy-js/commit/80f917d8925b95defc91abb962ea9b3fdd9cb02c)]:
+  - @signalwire/core@4.3.4
+  - @signalwire/webrtc@3.15.1
+
 ## [3.30.0] - 2026-03-23
 
 ### Changed
@@ -14,7 +26,6 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 - Updated dependencies [[`c07a1353537196201763e9f301a6fe27a510f26a`](https://github.com/signalwire/signalwire-js/commit/c07a1353537196201763e9f301a6fe27a510f26a), [`4122ecc4a6b50787c246d2b366df7f0f9782adbe`](https://github.com/signalwire/signalwire-js/commit/4122ecc4a6b50787c246d2b366df7f0f9782adbe)]:
   - @signalwire/webrtc@3.15.0
-
 
 ## [3.29.2] - 2026-02-04
 

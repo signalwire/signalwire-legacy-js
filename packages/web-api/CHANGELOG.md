@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.9] - 2026-12-14
+
+### Changed
+
+- [#1349](https://github.com/signalwire/signalwire-legacy-js/pull/1349) [`dc8f9ccff6c2364e8043f93237088f4d74beb010`](https://github.com/signalwire/signalwire-legacy-js/commit/dc8f9ccff6c2364e8043f93237088f4d74beb010) Thanks [@jpsantosbh](https://github.com/jpsantosbh)! - Bump `@signalwire/compatibility-api` to `^3.2.1` to pull in a patched `axios`. The minimum supported Node.js version is now 16, as required by `@signalwire/compatibility-api@3.2`.
+
+### Dependencies
+
+- Updated dependencies [[`dc8f9ccff6c2364e8043f93237088f4d74beb010`](https://github.com/signalwire/signalwire-legacy-js/commit/dc8f9ccff6c2364e8043f93237088f4d74beb010), [`80f917d8925b95defc91abb962ea9b3fdd9cb02c`](https://github.com/signalwire/signalwire-legacy-js/commit/80f917d8925b95defc91abb962ea9b3fdd9cb02c)]:
+  - @signalwire/core@4.3.4
+
 ## [3.1.6] - 2026-02-04
 
 ### Changed

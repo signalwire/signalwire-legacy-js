@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.3.4] - 2026-12-14
+
+### Changed
+
+- [#1349](https://github.com/signalwire/signalwire-legacy-js/pull/1349) [`dc8f9ccff6c2364e8043f93237088f4d74beb010`](https://github.com/signalwire/signalwire-legacy-js/commit/dc8f9ccff6c2364e8043f93237088f4d74beb010) Thanks [@jpsantosbh](https://github.com/jpsantosbh)! - Require Node.js 16 or newer. `@signalwire/core` now depends on `uuid@^11.1.1` to resolve GHSA-w5hq-g745-h8pq, and that version no longer runs on Node.js 14.
+
+### Fixed
+
+- [#1341](https://github.com/signalwire/signalwire-legacy-js/pull/1341) [`229096d`](https://github.com/signalwire/signalwire-legacy-js/commit/229096d707ab782e82f2a94ed1f302714ea10354) Thanks [@iAmmar7](https://github.com/iAmmar7)! - Fix: Authentication errors (-32002) during signalwire.connect now correctly disconnect the client without retrying. Transient server errors during connect now trigger a reconnect instead of being misreported as auth failures. Fixed a hang when calling disconnect() after an auth error.
+
 ## [4.3.2] - 2026-02-04
 
 ### Fixed

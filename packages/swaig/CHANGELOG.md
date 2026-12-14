@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.0.3] - 2026-12-14
+
+### Changed
+
+- [#1349](https://github.com/signalwire/signalwire-legacy-js/pull/1349) [`dc8f9ccff6c2364e8043f93237088f4d74beb010`](https://github.com/signalwire/signalwire-legacy-js/commit/dc8f9ccff6c2364e8043f93237088f4d74beb010) Thanks [@jpsantosbh](https://github.com/jpsantosbh)! - Bump `@fastify/swagger-ui` to `^6.1.5` to pull in a patched `@fastify/static`.
+
 ## [0.0.1] - 2025-03-04
 
 ### Changed

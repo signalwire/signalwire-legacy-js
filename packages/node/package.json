@@ -3,7 +3,7 @@
   "description": "SignalWire Node.js SDK",
   "author": "SignalWire Team <open.source@signalwire.com>",
   "license": "MIT",
-  "version": "3.0.5",
+  "version": "3.0.6",
   "main": "dist/index.node.js",
   "exports": {
     "require": "./dist/index.node.js",
@@ -37,8 +37,8 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@signalwire/realtime-api": "^4.1.2",
-    "@signalwire/web-api": "^3.1.4"
+    "@signalwire/realtime-api": "^4.2.3",
+    "@signalwire/web-api": "^3.1.9"
   },
   "types": "dist/node/src/index.d.ts"
 }

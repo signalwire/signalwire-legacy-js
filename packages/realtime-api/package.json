@@ -3,7 +3,7 @@
   "description": "SignalWire RealTime SDK for Node.js",
   "author": "SignalWire Team <open.source@signalwire.com>",
   "license": "MIT",
-  "version": "4.2.2",
+  "version": "4.2.3",
   "main": "dist/index.node.js",
   "exports": {
     "types": "./dist/realtime-api/src/index.d.ts",
@@ -38,7 +38,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@signalwire/core": "4.3.3",
+    "@signalwire/core": "4.3.4",
     "ws": "^8.17.1"
   },
   "devDependencies": {
