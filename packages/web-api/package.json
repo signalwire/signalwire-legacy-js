@@ -14,7 +14,7 @@
     "src"
   ],
   "engines": {
-    "node": ">=14"
+    "node": ">=16"
   },
   "keywords": [
     "signalwire",
@@ -37,7 +37,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@signalwire/compatibility-api": "^3.1.4",
+    "@signalwire/compatibility-api": "^3.2.1",
     "@signalwire/core": "4.3.2",
     "node-abort-controller": "^3.1.1",
     "node-fetch": "^2.6.11"

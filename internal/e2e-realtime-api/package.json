@@ -16,7 +16,6 @@
     "vite": "^7.0.0"
   },
   "dependencies": {
-    "@mapbox/node-pre-gyp": "^1.0.10",
     "tap": "^18.7.2",
     "ws": "^8.17.1"
   }

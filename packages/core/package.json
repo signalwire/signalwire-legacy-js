@@ -11,7 +11,7 @@
     "src"
   ],
   "engines": {
-    "node": ">=14"
+    "node": ">=16"
   },
   "keywords": [
     "signalwire",
@@ -41,11 +41,10 @@
     "eventemitter3": "^5.0.1",
     "loglevel": "^1.8.1",
     "redux": "^4.2.1",
-    "uuid": "^9.0.0"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@redux-saga/testing-utils": "^1.1.5",
-    "@types/uuid": "^9.0.2",
     "jest-websocket-mock": "^2.5.0",
     "mock-socket": "^9.2.1",
     "redux-saga-test-plan": "^4.0.6"
