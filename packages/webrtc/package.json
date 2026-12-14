@@ -24,12 +24,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/signalwire/signalwire-js"
+    "url": "https://github.com/signalwire/signalwire-legacy-js"
   },
   "bugs": {
-    "url": "https://github.com/signalwire/signalwire-js/issues"
+    "url": "https://github.com/signalwire/signalwire-legacy-js/issues"
   },
-  "homepage": "https://github.com/signalwire/signalwire-js/tree/master/packages/webrtc",
+  "homepage": "https://github.com/signalwire/signalwire-legacy-js/tree/master/packages/webrtc",
   "scripts": {
     "start": "tsc --watch --project tsconfig.build.json",
     "build": "tsc --project tsconfig.build.json && tsc --project tsconfig.cjs.json",

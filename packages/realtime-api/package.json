@@ -25,12 +25,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/signalwire/signalwire-js"
+    "url": "https://github.com/signalwire/signalwire-legacy-js"
   },
   "bugs": {
-    "url": "https://github.com/signalwire/signalwire-js/issues"
+    "url": "https://github.com/signalwire/signalwire-legacy-js/issues"
   },
-  "homepage": "https://github.com/signalwire/signalwire-js/tree/master/packages/realtime-api",
+  "homepage": "https://github.com/signalwire/signalwire-legacy-js/tree/master/packages/realtime-api",
   "scripts": {
     "start": "sw-build --dev --node --watchFormat=cjs",
     "build": "tsc --project tsconfig.build.json && sw-build --node",
