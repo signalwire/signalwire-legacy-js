@@ -3,7 +3,7 @@
   "description": "SignalWire SWAIG SDK",
   "author": "SignalWire Team <open.source@signalwire.com>",
   "license": "MIT",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "main": "dist/index.node.js",
   "exports": {
     "require": "./dist/index.node.js",
@@ -24,12 +24,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/signalwire/signalwire-js"
+    "url": "https://github.com/signalwire/signalwire-legacy-js"
   },
   "bugs": {
-    "url": "https://github.com/signalwire/signalwire-js/issues"
+    "url": "https://github.com/signalwire/signalwire-legacy-js/issues"
   },
-  "homepage": "https://github.com/signalwire/signalwire-js/tree/master/packages/swaig",
+  "homepage": "https://github.com/signalwire/signalwire-legacy-js/tree/master/packages/swaig",
   "scripts": {
     "start": "sw-build --dev --node --watchFormat=cjs",
     "build": "tsc --project tsconfig.build.json && sw-build --node",
@@ -39,7 +39,7 @@
   "dependencies": {
     "@fastify/basic-auth": "^6.0.1",
     "@fastify/swagger": "^9.2.0",
-    "@fastify/swagger-ui": "^5.1.0",
+    "@fastify/swagger-ui": "^6.1.5",
     "fastify": "^5.1.0"
   },
   "types": "dist/swaig/src/index.d.ts",

@@ -3,7 +3,7 @@
   "description": "SignalWire RealTime SDK for Node.js",
   "author": "SignalWire Team <open.source@signalwire.com>",
   "license": "MIT",
-  "version": "4.2.0",
+  "version": "4.2.3",
   "main": "dist/index.node.js",
   "exports": {
     "types": "./dist/realtime-api/src/index.d.ts",
@@ -15,7 +15,7 @@
     "src"
   ],
   "engines": {
-    "node": ">=14"
+    "node": ">=16"
   },
   "keywords": [
     "signalwire",
@@ -25,12 +25,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/signalwire/signalwire-js"
+    "url": "https://github.com/signalwire/signalwire-legacy-js"
   },
   "bugs": {
-    "url": "https://github.com/signalwire/signalwire-js/issues"
+    "url": "https://github.com/signalwire/signalwire-legacy-js/issues"
   },
-  "homepage": "https://github.com/signalwire/signalwire-js/tree/master/packages/realtime-api",
+  "homepage": "https://github.com/signalwire/signalwire-legacy-js/tree/master/packages/realtime-api",
   "scripts": {
     "start": "sw-build --dev --node --watchFormat=cjs",
     "build": "tsc --project tsconfig.build.json && sw-build --node",
@@ -38,7 +38,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@signalwire/core": "4.3.2",
+    "@signalwire/core": "4.3.4",
     "ws": "^8.17.1"
   },
   "devDependencies": {

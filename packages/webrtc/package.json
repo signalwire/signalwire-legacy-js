@@ -3,7 +3,7 @@
   "description": "SignalWire WebRTC library",
   "author": "SignalWire Team <open.source@signalwire.com>",
   "license": "MIT",
-  "version": "3.15.0",
+  "version": "3.15.1",
   "main": "dist/cjs/webrtc/src/index.js",
   "module": "dist/mjs/webrtc/src/index.js",
   "files": [
@@ -11,7 +11,7 @@
     "src"
   ],
   "engines": {
-    "node": ">=14"
+    "node": ">=16"
   },
   "keywords": [
     "signalwire",
@@ -24,12 +24,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/signalwire/signalwire-js"
+    "url": "https://github.com/signalwire/signalwire-legacy-js"
   },
   "bugs": {
-    "url": "https://github.com/signalwire/signalwire-js/issues"
+    "url": "https://github.com/signalwire/signalwire-legacy-js/issues"
   },
-  "homepage": "https://github.com/signalwire/signalwire-js/tree/master/packages/webrtc",
+  "homepage": "https://github.com/signalwire/signalwire-legacy-js/tree/master/packages/webrtc",
   "scripts": {
     "start": "tsc --watch --project tsconfig.build.json",
     "build": "tsc --project tsconfig.build.json && tsc --project tsconfig.cjs.json",
@@ -37,7 +37,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@signalwire/core": "4.3.2",
+    "@signalwire/core": "4.3.4",
     "sdp": "^3.2.0"
   },
   "types": "dist/cjs/webrtc/src/index.d.ts"

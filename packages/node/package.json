@@ -3,7 +3,7 @@
   "description": "SignalWire Node.js SDK",
   "author": "SignalWire Team <open.source@signalwire.com>",
   "license": "MIT",
-  "version": "3.0.4",
+  "version": "3.0.6",
   "main": "dist/index.node.js",
   "exports": {
     "require": "./dist/index.node.js",
@@ -14,7 +14,7 @@
     "src"
   ],
   "engines": {
-    "node": ">=14"
+    "node": ">=16"
   },
   "keywords": [
     "signalwire",
@@ -24,12 +24,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/signalwire/signalwire-js"
+    "url": "https://github.com/signalwire/signalwire-legacy-js"
   },
   "bugs": {
-    "url": "https://github.com/signalwire/signalwire-js/issues"
+    "url": "https://github.com/signalwire/signalwire-legacy-js/issues"
   },
-  "homepage": "https://github.com/signalwire/signalwire-js/tree/master/packages/node",
+  "homepage": "https://github.com/signalwire/signalwire-legacy-js/tree/master/packages/node",
   "scripts": {
     "start": "sw-build --dev --node",
     "build": "tsc --project tsconfig.build.json && sw-build --node",
@@ -37,8 +37,8 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@signalwire/realtime-api": "^4.1.2",
-    "@signalwire/web-api": "^3.1.4"
+    "@signalwire/realtime-api": "^4.2.3",
+    "@signalwire/web-api": "^3.1.9"
   },
   "types": "dist/node/src/index.d.ts"
 }
