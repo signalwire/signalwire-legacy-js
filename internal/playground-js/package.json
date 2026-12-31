@@ -9,7 +9,7 @@
     "test": ""
   },
   "dependencies": {
-    "firebase": "^11.3.1",
+    "firebase": "^13.5.1",
     "pako": "^2.1.0"
   },
   "devDependencies": {
